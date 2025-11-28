@@ -1,0 +1,14 @@
+C:\Users\mormy\source\repos\Lab1_1\Lab1_1\bin\Debug\net8.0\Lab1_1.exe
+C:\Users\mormy\source\repos\Lab1_1\Lab1_1\bin\Debug\net8.0\Lab1_1.deps.json
+C:\Users\mormy\source\repos\Lab1_1\Lab1_1\bin\Debug\net8.0\Lab1_1.runtimeconfig.json
+C:\Users\mormy\source\repos\Lab1_1\Lab1_1\bin\Debug\net8.0\Lab1_1.dll
+C:\Users\mormy\source\repos\Lab1_1\Lab1_1\bin\Debug\net8.0\Lab1_1.pdb
+C:\Users\mormy\source\repos\Lab1_1\Lab1_1\obj\Debug\net8.0\Lab1_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mormy\source\repos\Lab1_1\Lab1_1\obj\Debug\net8.0\Lab1_1.AssemblyInfoInputs.cache
+C:\Users\mormy\source\repos\Lab1_1\Lab1_1\obj\Debug\net8.0\Lab1_1.AssemblyInfo.cs
+C:\Users\mormy\source\repos\Lab1_1\Lab1_1\obj\Debug\net8.0\Lab1_1.csproj.CoreCompileInputs.cache
+C:\Users\mormy\source\repos\Lab1_1\Lab1_1\obj\Debug\net8.0\Lab1_1.dll
+C:\Users\mormy\source\repos\Lab1_1\Lab1_1\obj\Debug\net8.0\refint\Lab1_1.dll
+C:\Users\mormy\source\repos\Lab1_1\Lab1_1\obj\Debug\net8.0\Lab1_1.pdb
+C:\Users\mormy\source\repos\Lab1_1\Lab1_1\obj\Debug\net8.0\Lab1_1.genruntimeconfig.cache
+C:\Users\mormy\source\repos\Lab1_1\Lab1_1\obj\Debug\net8.0\ref\Lab1_1.dll
